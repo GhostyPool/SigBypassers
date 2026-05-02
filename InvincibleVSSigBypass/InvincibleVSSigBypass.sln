@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37216.2 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "InvincibleVSSigBypass", "InvincibleVSSigBypass\InvincibleVSSigBypass.vcxproj", "{320562FC-3A1E-44D0-9834-A13605050BAC}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Debug|x86 = Debug|x86
+		Release|x64 = Release|x64
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{320562FC-3A1E-44D0-9834-A13605050BAC}.Debug|x64.ActiveCfg = Debug|x64
+		{320562FC-3A1E-44D0-9834-A13605050BAC}.Debug|x64.Build.0 = Debug|x64
+		{320562FC-3A1E-44D0-9834-A13605050BAC}.Debug|x86.ActiveCfg = Debug|Win32
+		{320562FC-3A1E-44D0-9834-A13605050BAC}.Debug|x86.Build.0 = Debug|Win32
+		{320562FC-3A1E-44D0-9834-A13605050BAC}.Release|x64.ActiveCfg = Release|x64
+		{320562FC-3A1E-44D0-9834-A13605050BAC}.Release|x64.Build.0 = Release|x64
+		{320562FC-3A1E-44D0-9834-A13605050BAC}.Release|x86.ActiveCfg = Release|Win32
+		{320562FC-3A1E-44D0-9834-A13605050BAC}.Release|x86.Build.0 = Release|Win32
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {A04028D2-E650-4696-B414-7296A5CA24F4}
+	EndGlobalSection
+EndGlobal
